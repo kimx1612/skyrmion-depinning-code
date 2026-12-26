@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+results/
+**/results/
+**/LLG_*/
+**/pinning_*/
+*.vtk
+*.vts
+*.ovf
+*.log
+# Local plot outputs (source data are not ignored).
+/Fig1/fig1.pdf
+/Fig1/fig1.png
+/Fig1/preview.png
+**/fig2.pdf
+**/fig3.pdf
+**/fig2_fig1_matched_preview.png
+**/fig3_fig1_matched_preview.png
+**/panel_b_2.png
+**/panel_b_3.png
+/shared/theory/radius.png
+/shared/theory/trajectories.png
+/shared/theory/single_axis.csv
+/shared/theory/two_axis.csv
+/shared/theory/switches.csv

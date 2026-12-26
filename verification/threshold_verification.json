@@ -1,0 +1,30 @@
+{
+  "single_axis_escape": 7,
+  "single_axis_pinned_points": 7,
+  "single_axis_pinned_branches": 14,
+  "two_axis_escape": 7,
+  "two_axis_pinned_points": 7,
+  "two_axis_pinned_branches": 14,
+  "r_m_nm": 25.77588102012615,
+  "Fmax_meV_nm": 4.165145424265114,
+  "j_DC_stat_A_m2": 322602481065.97687,
+  "ratios_to_theory": {
+    "X_escape": [
+      1.030074321392049,
+      1.0343806364646129
+    ],
+    "X_pinned": [
+      0.97,
+      0.9700000000000003
+    ],
+    "XY_escape": [
+      1.0300307314138395,
+      1.0300307314138397
+    ],
+    "XY_pinned": [
+      0.9700289412343925,
+      0.9700289412343928
+    ]
+  },
+  "note": "Consistency check of archived summaries, plotted currents and orbit matching."
+}

@@ -1,0 +1,23 @@
+{
+  "eta_fit": 1.840295816710076,
+  "rmse_nm": 0.1347738504575688,
+  "eta_rounded": 1.84,
+  "rmse_eta_1p84_nm": 0.1514515434591449,
+  "alpha": 0.005,
+  "beta": 0.03,
+  "J0_A_m2": 5200000000.0,
+  "fit_window_ns": [
+    0.0,
+    1300.0
+  ],
+  "feedback_interval_ps": 50.0,
+  "fixed_switch_slope": 0.042731078659542766,
+  "model_parameters": [
+    234.85148,
+    16.980516,
+    29.141787
+  ],
+  "lambda": 3.867687837,
+  "chi": 4.9854973679e-11,
+  "method": "closed-loop RK4, four substeps per 50 ps, radial RMSE"
+}

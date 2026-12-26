@@ -1,11 +1,10 @@
-# Two-axis escape sweep, 240 nm film (rerun implementation).
-# Only lateral mesh, defect center and output prefix changed from legacy/Rd30_XY_alpha_scan_103.jl.
+# Two-axis depinning sweep for a 240 nm film.
 using MicroMagnetic, CUDA, LinearAlgebra, Printf, Dates
 
 set_backend("cuda")
 set_precision(Float64)
 
-# Physical parameters: identical to the previous XY feedback simulation.
+# Physical parameters.
 const Nx, Ny = 240, 240
 const d, h = 1e-9, 1e-9
 const Lx, Ly = Nx*d, Ny*d

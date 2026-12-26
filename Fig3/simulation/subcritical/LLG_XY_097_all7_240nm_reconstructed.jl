@@ -1,11 +1,10 @@
-# Two-axis inner/outer pinning sweep for seven damping values (rerun implementation).
-# Only alpha list changed from LLG_XY_subcritical_inner_outer_v2.jl.
+# Two-axis pinning tests for seven damping values from inner and outer initial positions.
 using MicroMagnetic, CUDA, LinearAlgebra, Printf, Dates, Statistics
 
 set_backend("cuda")
 set_precision(Float64)
 
-# ---------------- Physical parameters: unchanged ----------------
+# ---------------- Physical parameters ----------------
 const Nx, Ny = 240, 240
 const d, h = 1e-9, 1e-9
 const Lx, Ly = Nx*d, Ny*d
